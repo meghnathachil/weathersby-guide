@@ -12,6 +12,22 @@ A full-stack website featuring a searchable business member directory, domestic 
 - Dynamic data retrieval through REST APIs
 - Reusable navigation and page components
 
+## Website Screenshots
+### Homepage
+![Homepage](screenshots/homepage.png)
+![Homepage Bottom](screenshots/bottomhomepage.png)
+### Member Search
+![Member Search](screenshots/search.png)
+### Domestic Members
+![Domestic Members](screenshots/domestic.png)
+### International Members
+![International Members](screenshots/international.png)
+### Add Member
+![Add Member](screenshots/add-member.png)
+### Contact Page
+![Contact Page](screenshots/contact.png)
+
+
 ## Tech Stack
 
 - Frontend: Next.js, React, TypeScript, CSS
